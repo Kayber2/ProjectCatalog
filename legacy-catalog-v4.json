@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "catalog_version": 4,
+  "generated_at": "2026-12-25T00:55:00Z",
+  "min_runnerauto_version": "1.4.0",
+  "projects": [
+    {
+      "id": "larpcity",
+      "repository": "larpcity/larp",
+      "repository_url": "https://github.com/larpcity/larp",
+      "releases_url": "https://github.com/larpcity/larp/releases",
+      "alternative_releases_url": "https://git.larpcity.xyz/larpcity/larp/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.larpcity.xyz/api/v1/repos/larpcity/larp/releases?limit=50",
+          "priority": 1
+        }
+      ],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "larpcity-neo",
+      "repository": "larpcity/larpcity-neo",
+      "repository_url": "https://github.com/larpcity/larpcity-neo",
+      "releases_url": "https://github.com/larpcity/larpcity-neo/releases",
+      "alternative_releases_url": "https://git.larpcity.xyz/larpcity/larpcity-neo/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.larpcity.xyz/api/v1/repos/larpcity/larpcity-neo/releases?limit=50",
+          "priority": 1
+        }
+      ],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "larp-amd",
+      "repository": "iceboerg00/larp-amd",
+      "repository_url": "https://git.gtahub.st/github/iceboerg00--larp-amd",
+      "releases_url": "https://git.gtahub.st/github/iceboerg00--larp-amd/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.gtahub.st/api/v1/repos/github/iceboerg00--larp-amd/releases?limit=50",
+          "priority": 1
+        }
+      ],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "larp-zer0",
+      "repository": "Gatewayzero/larp-zer0-amd",
+      "repository_url": "https://github.com/Gatewayzero/larp-zer0-amd",
+      "releases_url": "https://github.com/Gatewayzero/larp-zer0-amd/releases",
+      "release_sources": [],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "minixs",
+      "repository": "Androtim/MiniXS",
+      "repository_url": "https://git.gtahub.st/github/Androtim--MiniVI",
+      "releases_url": "https://git.gtahub.st/github/Androtim--MiniVI/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.gtahub.st/api/v1/repos/github/Androtim--MiniVI/releases?limit=50",
+          "priority": 1
+        }
+      ],
+      "mirror_first": true,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "vodka",
+      "repository": "skuza-oss/vodka",
+      "repository_url": "https://github.com/skuza-oss/vodka",
+      "releases_url": "https://git.gtahub.st/skuza/vodka/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.gtahub.st/api/v1/repos/skuza/vodka/releases?limit=50",
+          "priority": 1
+        },
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.gtahub.st/api/v1/repos/github/skuza-oss--vodka/releases?limit=50",
+          "priority": 2
+        }
+      ],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "vodka-rdna",
+      "repository": "VGLALALA/vodka-rdna",
+      "repository_url": "https://git.gtahub.st/github/VGLALALA--vodka-rdna",
+      "releases_url": "https://git.gtahub.st/github/VGLALALA--vodka-rdna/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.gtahub.st/api/v1/repos/github/VGLALALA--vodka-rdna/releases?limit=50",
+          "priority": 1
+        }
+      ],
+      "mirror_first": true,
+      "mirror_only": true,
+      "asset_names": [
+        "vodka-rdna-win64.zip"
+      ],
+      "support_assets": [
+        {
+          "id": "base-shader-pack",
+          "name": "vodka-win64.zip",
+          "url": "https://git.gtahub.st/github/skuza-oss--vodka/releases/download/v0.7.7/vodka-win64.zip",
+          "sha256": "33adef9bf127396137a40876e6ff0eae59da65ca95745c61224234db10961971",
+          "max_bytes": 268435456
+        }
+      ]
+    },
+    {
+      "id": "sherex-amd",
+      "repository": "lyrio4148-code/Sherex-AMD",
+      "repository_url": "https://github.com/lyrio4148-code/Sherex-AMD",
+      "releases_url": "https://github.com/lyrio4148-code/Sherex-AMD/releases",
+      "release_sources": [],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "jaxe",
+      "repository": "MrEikka/jaxe",
+      "repository_url": "https://git.gtahub.st/MrEikka/jaxe",
+      "releases_url": "https://git.gtahub.st/MrEikka/jaxe/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.gtahub.st/api/v1/repos/MrEikka/jaxe/releases?limit=50",
+          "priority": 1
+        }
+      ],
+      "mirror_first": true,
+      "mirror_only": true,
+      "asset_names": []
+    },
+    {
+      "id": "radeon-city",
+      "repository": "Motatech2009/RadeonCity",
+      "repository_url": "https://github.com/Motatech2009/RadeonCity",
+      "releases_url": "https://github.com/Motatech2009/RadeonCity/releases",
+      "release_sources": [],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "clancy",
+      "repository": "ka1qux/clancy-larp",
+      "repository_url": "https://github.com/ka1qux/clancy-larp",
+      "releases_url": "https://github.com/ka1qux/clancy-larp/releases",
+      "release_sources": [],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "stivenlvdk",
+      "repository": "Stiven0101/StivenLVDK",
+      "repository_url": "https://github.com/Stiven0101/StivenLVDK",
+      "releases_url": "https://github.com/Stiven0101/StivenLVDK/releases",
+      "release_sources": [],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "project-kovak",
+      "repository": "wagnur/Project-Kovak",
+      "repository_url": "https://git.gtahub.st/github/wagnur--Project-Kovak",
+      "releases_url": "https://git.gtahub.st/github/wagnur--Project-Kovak/releases",
+      "alternative_releases_url": "https://github.com/wagnur/Project-Kovak/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.gtahub.st/api/v1/repos/github/wagnur--Project-Kovak/releases?limit=50",
+          "priority": 1
+        }
+      ],
+      "mirror_first": true,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "shadder",
+      "repository": "shadder6/SHADDER",
+      "repository_url": "https://github.com/shadder6/SHADDER",
+      "releases_url": "https://github.com/shadder6/SHADDER/releases",
+      "release_sources": [],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "larp-more-better",
+      "repository": "larp-more-better/larp-more-better",
+      "repository_url": "https://github.com/larp-more-better/larp-more-better",
+      "releases_url": "https://github.com/larp-more-better/larp-more-better/releases",
+      "release_sources": [],
+      "mirror_first": false,
+      "mirror_only": false,
+      "asset_names": []
+    },
+    {
+      "id": "victory-bogdy",
+      "repository": "victory-bogdy/victory-bogdy",
+      "repository_url": "https://radicle.network/nodes/oak.radicle.garden/rad%3AzAcnoYcDAjaT2pVwiEwrtdHZ2DRk",
+      "releases_url": "https://git.victorybogdy.com/victory-bogdy/victory-bogdy/releases",
+      "release_sources": [
+        {
+          "kind": "forgejo_api",
+          "url": "https://git.victorybogdy.com/api/v1/repos/victory-bogdy/victory-bogdy/releases?limit=50",
+          "priority": 1
+        }
+      ],
+      "mirror_first": true,
+      "mirror_only": true,
+      "asset_names": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "larpcity",
+  "repository": "larpcity/larp",
+  "repository_url": "https://github.com/larpcity/larp",
+  "releases_url": "https://github.com/larpcity/larp/releases",
+  "alternative_releases_url": "https://git.larpcity.xyz/larpcity/larp/releases",
+  "release_sources": [
+    {
+      "kind": "forgejo_api",
+      "url": "https://git.larpcity.xyz/api/v1/repos/larpcity/larp/releases?limit=50",
+      "priority": 1
+    }
+  ],
+  "mirror_first": false,
+  "mirror_only": false,
+  "asset_names": []
+}

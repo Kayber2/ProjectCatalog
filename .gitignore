@@ -1,0 +1,6 @@
+catalog.preview.json
+__pycache__/
+*.pem
+*.key
+.env
+.venv/

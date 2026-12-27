@@ -1,0 +1,27 @@
+{
+  "id": "vodka-rdna",
+  "repository": "VGLALALA/vodka-rdna",
+  "repository_url": "https://git.gtahub.st/github/VGLALALA--vodka-rdna",
+  "releases_url": "https://git.gtahub.st/github/VGLALALA--vodka-rdna/releases",
+  "release_sources": [
+    {
+      "kind": "forgejo_api",
+      "url": "https://git.gtahub.st/api/v1/repos/github/VGLALALA--vodka-rdna/releases?limit=50",
+      "priority": 1
+    }
+  ],
+  "mirror_first": true,
+  "mirror_only": true,
+  "asset_names": [
+    "vodka-rdna-win64.zip"
+  ],
+  "support_assets": [
+    {
+      "id": "base-shader-pack",
+      "name": "vodka-win64.zip",
+      "url": "https://git.gtahub.st/github/skuza-oss--vodka/releases/download/v0.7.7/vodka-win64.zip",
+      "sha256": "33adef9bf127396137a40876e6ff0eae59da65ca95745c61224234db10961971",
+      "max_bytes": 268435456
+    }
+  ]
+}
