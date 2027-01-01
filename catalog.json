@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "catalog_version": 14,
-  "generated_at": "2027-01-01T02:12:42.119Z",
+  "catalog_version": 15,
+  "generated_at": "2027-01-01T07:21:36.060Z",
   "min_runnerauto_version": "1.4.0",
   "projects": [
     {
@@ -23894,13 +23894,16 @@
       "support_assets": [],
       "locales": {
         "pt-BR": {
-          "name": "Tequila"
+          "name": "Tequila",
+          "description": "Tequila de recompdev. Motor clássico para Windows x64 e NVIDIA RTX."
         },
         "en-US": {
-          "name": "Tequila"
+          "name": "Tequila",
+          "description": "Tequila by recompdev. Classic engine for Windows x64 and NVIDIA RTX."
         },
         "es-ES": {
-          "name": "Tequila"
+          "name": "Tequila",
+          "description": "Tequila de recompdev. Motor clásico para Windows x64 y NVIDIA RTX."
         }
       },
       "memory": {
@@ -23908,9 +23911,9 @@
         "name": "Tequila",
         "repository_url": "https://git.gtahub.st/github/recompdev--tequila",
         "gpu_compatibility": {
-          "amd": "unsupported",
+          "amd": "documented",
           "nvidia": "documented",
-          "intel": "unsupported"
+          "intel": "documented"
         },
         "evidence_status": "documented_profiles",
         "declared_vram_profiles_gb": [
@@ -25533,16 +25536,16 @@
           "size": 42924
         },
         {
-          "role": "hero_light",
-          "url": "https://raw.githubusercontent.com/Kayber2/ProjectCatalog/main/projects/tequila/assets/light/hero.webp",
-          "sha256": "5f2158ae0fe142457150f1b2f437440abae9f2b5c811e4356d83f7244aa98b22",
-          "size": 42102
-        },
-        {
           "role": "hero",
           "url": "https://raw.githubusercontent.com/Kayber2/ProjectCatalog/main/projects/tequila/assets/light/carousel.webp",
           "sha256": "ad0ca684c1295f11c2c1fb2f8480fd0ea9435865efe130dec2bba10baa08dc74",
           "size": 87010
+        },
+        {
+          "role": "hero_light",
+          "url": "https://raw.githubusercontent.com/Kayber2/ProjectCatalog/main/projects/tequila/assets/light/hero.webp",
+          "sha256": "5f2158ae0fe142457150f1b2f437440abae9f2b5c811e4356d83f7244aa98b22",
+          "size": 42102
         }
       ]
     },

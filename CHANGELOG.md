@@ -1,5 +1,11 @@
 # Histórico do ProjectCatalog
 
+## [0.0.0.0.2] - 2027-01-01
+
+### Projetos adicionados
+
+- mandy <!-- project:mandy -->
+
 ## [0.0.0.0.1] - 2026-12-31
 
 ### Projetos adicionados
