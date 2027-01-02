@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "catalog_version": 18,
-  "generated_at": "2027-01-02T09:08:25.029Z",
+  "catalog_version": 19,
+  "generated_at": "2027-01-02T12:48:53.290Z",
   "min_runnerauto_version": "1.4.0",
   "projects": [
     {
@@ -5803,13 +5803,16 @@
       "support_assets": [],
       "locales": {
         "pt-BR": {
-          "name": "Larp More Better"
+          "name": "Larp More Better",
+          "description": "Na versão 0.9.1, use o RunnerAuto atualizado. Ao clicar em Jogar, conclua a conversão no larp-launcher.exe."
         },
         "en-US": {
-          "name": "Larp More Better"
+          "name": "Larp More Better",
+          "description": "For version 0.9.1, update RunnerAuto. Click Play and complete the conversion in larp-launcher.exe."
         },
         "es-ES": {
-          "name": "Larp More Better"
+          "name": "Larp More Better",
+          "description": "Para la versión 0.9.1, actualiza RunnerAuto. Pulsa Jugar y completa la conversión en larp-launcher.exe."
         }
       },
       "memory": {
@@ -24626,13 +24629,16 @@
       "support_assets": [],
       "locales": {
         "pt-BR": {
-          "name": "Sherex AMD"
+          "name": "Sherex AMD",
+          "description": "Para instalar a versão 3.6.28, atualize o RunnerAuto. Clique em Jogar e conclua a configuração no sherex-launcher.exe."
         },
         "en-US": {
-          "name": "Sherex AMD"
+          "name": "Sherex AMD",
+          "description": "Update RunnerAuto to install version 3.6.28. Click Play and finish setup in sherex-launcher.exe."
         },
         "es-ES": {
-          "name": "Sherex AMD"
+          "name": "Sherex AMD",
+          "description": "Actualiza RunnerAuto para instalar la versión 3.6.28. Pulsa Jugar y completa la configuración en sherex-launcher.exe."
         }
       },
       "memory": {
@@ -27137,15 +27143,15 @@
       "locales": {
         "pt-BR": {
           "name": "Tequila",
-          "description": "Tequila de recompdev. Motor clássico para Windows x64 e NVIDIA RTX."
+          "description": "Windows x64 com AMD, NVIDIA RTX ou Intel. Para a versão 2.0.0, atualize o RunnerAuto e conclua a configuração no tequila-launcher.exe ao clicar em Jogar."
         },
         "en-US": {
           "name": "Tequila",
-          "description": "Tequila by recompdev. Classic engine for Windows x64 and NVIDIA RTX."
+          "description": "Windows x64 with AMD, NVIDIA RTX or Intel. For version 2.0.0, update RunnerAuto, click Play and finish setup in tequila-launcher.exe."
         },
         "es-ES": {
           "name": "Tequila",
-          "description": "Tequila de recompdev. Motor clásico para Windows x64 y NVIDIA RTX."
+          "description": "Windows x64 con AMD, NVIDIA RTX o Intel. Para la versión 2.0.0, actualiza RunnerAuto, pulsa Jugar y completa la configuración en tequila-launcher.exe."
         }
       },
       "memory": {
@@ -27167,7 +27173,7 @@
           16,
           32
         ],
-        "source": "README v0.7.2 · NVIDIA RTX"
+        "source": "README v0.7.2 (RAM/VRAM) e v2.0.0 (NVIDIA RTX recomendada, suporte inicial a AMD Radeon e Intel Arc)"
       },
       "native_runtime": {
         "schema_version": 1,
